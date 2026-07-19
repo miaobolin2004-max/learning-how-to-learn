@@ -1,0 +1,4 @@
+interface:
+  display_name: "拆仿练创学习法"
+  short_description: "用拆、仿、练、创把陌生领域转化为可执行且可验证的实战学习计划"
+  default_prompt: "使用 $chai-fang-lian-chuang 帮我快速入门一个陌生领域，并制定拆、仿、练、创计划。"
